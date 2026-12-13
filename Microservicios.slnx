@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ComprasService/ComprasService.csproj" />
+  <Project Path="InventoryService/InventoryService.csproj" />
+</Solution>
